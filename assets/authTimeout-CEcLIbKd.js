@@ -1,0 +1,1 @@
+function e(e){return new Promise((t,n)=>{let r=setTimeout(()=>n(Object.assign(Error(`Authentication timed out`),{code:`request_timeout`})),2e4);e.then(e=>{clearTimeout(r),t(e)},e=>{clearTimeout(r),n(e)})})}export{e as t};
