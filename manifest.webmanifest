@@ -6,7 +6,7 @@
   "start_url": "/app/today",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#FAF8F4",
-  "theme_color": "#FAF8F4",
-  "icons": [{ "src": "/oneday-logo.webp", "sizes": "any", "type": "image/webp", "purpose": "any" }]
+  "background_color": "#F8F9FA",
+  "theme_color": "#377A69",
+  "icons": [{ "src": "/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
 }
