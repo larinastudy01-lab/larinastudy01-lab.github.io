@@ -1,0 +1,1 @@
+import"./client-3KUG-7NX.js";import"./validation-B9NeRnV8.js";import"./LifeOsPage-DTncu4Tp.js";import"./storeSession-KzMZTvHg.js";var e=async e=>{throw Error(`app/unavailable`)};export{e as createResourceStore};

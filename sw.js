@@ -1,5 +1,5 @@
 // Cache public static files only. Authenticated HTML, API responses and personal records are never stored.
-const STATIC_CACHE='oneday-static-5.2.0';
+const STATIC_CACHE='oneday-static-5.3.0';
 const offlineUrl=new URL('offline.html',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(STATIC_CACHE).then(cache=>cache.add(offlineUrl))));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('oneday-static-')&&key!==STATIC_CACHE)await caches.delete(key);await self.clients.claim();})()));
